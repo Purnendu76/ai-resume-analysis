@@ -22,7 +22,7 @@ export default function Home() {
     </section>
     {
       resumes.length > 0 && (
-        <div className="resumes-section">
+        <div className="resumes-section py -30x">
           {resumes.map((resume) => (
             <ResumeCrad key={resume.id} resume={resume} />
           ))}
